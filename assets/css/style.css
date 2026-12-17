@@ -396,3 +396,23 @@ p { margin: 0 0 1em; }
 .pied__liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; list-style: none; padding: 0; margin: 0 0 16px; font-size: 0.95rem; }
 .pied__liens a { color: var(--texte-doux); text-decoration: none; }
 .pied__liens a:hover { color: var(--rouille); text-decoration: underline; }
+
+/* ---------- Page Course 2027 : affiche et plan ---------- */
+.affiche-heros { background: #ede6d2; }
+.affiche-heros__grille { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+.affiche-heros__affiche { display: block; }
+.affiche-heros__affiche img { width: 100%; max-width: 480px; margin: 0 auto; border-radius: 6px; box-shadow: 0 14px 40px rgba(35, 28, 110, 0.25); }
+.affiche-heros__surtitre { font-family: var(--police-titre); text-transform: uppercase; letter-spacing: 0.08em; color: var(--rouille); font-weight: 600; margin: 0 0 6px; }
+.affiche-heros__date { font-family: var(--police-titre); font-size: 1.6rem; line-height: 1.25; color: var(--indigo); font-weight: 600; margin: 10px 0 18px; }
+.affiche-heros__note { font-size: 0.95rem; color: var(--texte-doux); margin-top: 16px; }
+.groupe-boutons--gauche { justify-content: flex-start; }
+.groupe-boutons--gauche { margin-top: 24px; }
+@media (max-width: 860px) {
+  .affiche-heros__grille { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+  .affiche-heros__affiche img { max-width: 420px; }
+  .groupe-boutons--gauche { justify-content: center; }
+}
+.plan-parcours { display: block; margin-top: 28px; }
+.plan-parcours img { width: 100%; border-radius: var(--rayon); box-shadow: var(--ombre); background: var(--blanc); }
+.bouton--inactif { cursor: default; opacity: 0.75; }
+.bouton--inactif:hover { background: var(--orange); border-color: var(--orange); }
