@@ -416,3 +416,7 @@ p { margin: 0 0 1em; }
 .plan-parcours img { width: 100%; border-radius: var(--rayon); box-shadow: var(--ombre); background: var(--blanc); }
 .bouton--inactif { cursor: default; opacity: 0.75; }
 .bouton--inactif:hover { background: var(--orange); border-color: var(--orange); }
+.bouton--inscription { background: #b32d1e; border-color: #b32d1e; color: #fff; border-radius: 10px; font-family: var(--police-titre); font-weight: 700; font-size: 1.45rem; text-transform: uppercase; letter-spacing: 0.04em; padding: 18px 46px; box-shadow: 0 10px 24px rgba(179, 45, 30, 0.35); animation: pulsation-inscription 2.4s ease-in-out infinite; }
+.bouton--inscription:hover { background: var(--indigo); border-color: var(--indigo); color: #fff; animation: none; transform: translateY(-2px); }
+@keyframes pulsation-inscription { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@media (prefers-reduced-motion: reduce) { .bouton--inscription { animation: none; } }
