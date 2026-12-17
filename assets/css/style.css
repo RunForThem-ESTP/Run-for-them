@@ -420,3 +420,8 @@ p { margin: 0 0 1em; }
 .bouton--inscription:hover { background: var(--indigo); border-color: var(--indigo); color: #fff; animation: none; transform: translateY(-2px); }
 @keyframes pulsation-inscription { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 @media (prefers-reduced-motion: reduce) { .bouton--inscription { animation: none; } }
+.promo-course { background: #ede6d2; }
+.promo-course__affiche { display: block; }
+.promo-course__affiche img { width: 100%; max-width: 380px; margin: 0 auto; border-radius: 6px; box-shadow: 0 14px 40px rgba(35, 28, 110, 0.25); }
+.promo-course .groupe-boutons { align-items: center; }
+@media (max-width: 860px) { .promo-course { text-align: center; } .promo-course .groupe-boutons--gauche { justify-content: center; } }
