@@ -433,3 +433,5 @@ p { margin: 0 0 1em; }
 .section--entete { padding: 48px 0 56px; }
 .intro--serre { margin-bottom: 18px; }
 .intro--serre h1 { margin-bottom: 8px; }
+.infos.infos--course { display: block; columns: 3 300px; column-gap: 24px; }
+.infos--course .info { break-inside: avoid; display: inline-block; width: 100%; margin-bottom: 24px; }
