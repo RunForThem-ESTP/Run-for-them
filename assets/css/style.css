@@ -430,3 +430,6 @@ p { margin: 0 0 1em; }
 .infos--course .info { border-top-color: #b32d1e; }
 .info__icone { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #f6e3df; color: #b32d1e; margin-bottom: 12px; }
 .info__icone svg { width: 26px; height: 26px; }
+.section--entete { padding: 48px 0 56px; }
+.intro--serre { margin-bottom: 18px; }
+.intro--serre h1 { margin-bottom: 8px; }
