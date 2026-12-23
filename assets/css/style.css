@@ -425,3 +425,8 @@ p { margin: 0 0 1em; }
 .promo-course__affiche img { width: 100%; max-width: 380px; margin: 0 auto; border-radius: 6px; box-shadow: 0 14px 40px rgba(35, 28, 110, 0.25); }
 .promo-course .groupe-boutons { align-items: center; }
 @media (max-width: 860px) { .promo-course { text-align: center; } .promo-course .groupe-boutons--gauche { justify-content: center; } }
+.intro--serre { margin-bottom: 28px; }
+.sous-titre-programme { font-size: 1.6rem; margin-top: 8px; }
+.infos--course .info { border-top-color: #b32d1e; }
+.info__icone { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #f6e3df; color: #b32d1e; margin-bottom: 12px; }
+.info__icone svg { width: 26px; height: 26px; }
